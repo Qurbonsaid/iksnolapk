@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">X va 0</string>
+    <string name="turn_x">Navbat: X</string>
+    <string name="turn_o">Navbat: 0</string>
+    <string name="win_x">X g\'olib bo\'ldi!</string>
+    <string name="win_o">0 g\'olib bo\'ldi!</string>
+    <string name="draw">Durrang!</string>
+    <string name="restart">Qayta boshlash</string>
+    <string name="reset_score">Hisobni nolga tushirish</string>
+</resources>

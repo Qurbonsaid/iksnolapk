@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#121212</color>
+    <color name="surface_dark">#1E1E2E</color>
+    <color name="cell_bg">#2A2A3C</color>
+    <color name="cell_win_bg">#3B4261</color>
+    <color name="x_color">#FF5252</color>
+    <color name="o_color">#448AFF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0C0</color>
+    <color name="accent">#6C63FF</color>
+</resources>
